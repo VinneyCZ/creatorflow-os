@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CreatorFlow OS v1.0 — YouTube Business Command Center for Google Sheets</title>
+  <meta name="description" content="A lean 5-tab Native Google Sheets + Apps Script Command Center for solo monetized YouTube creators. 1-click Drive folders & Google Doc scripts, sponsor rate card & rights guard, PDF invoicing, and draft-only Gmail overdue reminders.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="logo"><span class="logo-dot"></span> CreatorFlow OS</a>
+      <nav class="nav-links">
+        <a href="#preview">Inside the 5 Tabs</a>
+        <a href="#automations">Automations</a>
+        <a href="#calculator">Rate Calculator</a>
+        <a href="#compare">Compare</a>
+        <a href="#faq">FAQ</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Get CreatorFlow OS — $19</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Native Google Sheets + Apps Script • $0/Month Forever</div>
+        <h1>Run Your YouTube Channel Like a Business — <span>Without Notion Bloat or Monthly SaaS Fees</span></h1>
+        <p class="hero-sub">
+          Built for solo monetized creators (5k–100k subscribers) who already live in Google Drive, Google Docs, and Gmail. Five lean tabs. Three real Google Workspace automations. One-time purchase.
+        </p>
+        <div class="hero-cta">
+          <a href="#pricing" class="btn btn-primary">Get Founding Creator Access — $19</a>
+          <a href="#preview" class="btn btn-secondary">Explore the 5 Tabs ↓</a>
+        </div>
+        <div class="trust-pills">
+          <span>✓ <strong>100% Native Google Sheets</strong></span>
+          <span>✓ <strong>Gmail Draft-Only Safe Mode</strong></span>
+          <span>✓ <strong>Zero Commissions or Subscriptions</strong></span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/gumroad_cover.png" alt="CreatorFlow OS Dashboard and Sidebar Preview">
+        <div class="hero-caption">
+          <span>CreatorFlow OS v1.0 • Demo Channel View</span>
+          <span>5 Tabs • 3 Workspace Automations</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Built From Real Creator Frustrations</div>
+        <h2>Why Most Creator Templates Get Abandoned After Two Weeks</h2>
+        <p>Before writing a single formula, we analyzed 18 competing creator templates and real community threads across YouTube and spreadsheet forums. Three recurring problems stood out:</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon red">🗂️</div>
+          <h3>Bloated Notion "Operating Systems"</h3>
+          <p>Dozens of nested databases and slow mobile views turn simple video planning into maintenance chores—and still leave you exporting finances to a spreadsheet.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon red">💸</div>
+          <h3>Late Net-30/60 Sponsors &amp; Rights Traps</h3>
+          <p>Brand deals buried in Gmail threads lead to underpriced integrations, forgotten usage-rights or exclusivity expirations, and unpaid invoices sitting past due.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon red">💥</div>
+          <h3>Fragile $5 Marketplace Sheets</h3>
+          <p>Aesthetic sheets break with <code>#REF!</code> errors, force tedious manual folder/invoice work, and lack real Google Docs, Drive, and Gmail integration.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="preview" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Zero Bloat • Strictly 5 Tabs</div>
+        <h2>Look Inside Every Tab of CreatorFlow OS</h2>
+        <p>Click through the 5 modules below to inspect the exact structure, auto-calculated columns, and anti-double-counting architecture.</p>
+      </div>
+      <div class="preview-shell">
+        <div class="preview-tabs">
+          <button class="tab-btn active" data-tab="dashboard">1. Dashboard</button>
+          <button class="tab-btn" data-tab="pipeline">2. Video Pipeline</button>
+          <button class="tab-btn" data-tab="sponsors">3. Sponsor Deals</button>
+          <button class="tab-btn" data-tab="money">4. Money &amp; Taxes</button>
+          <button class="tab-btn" data-tab="invoice">5. Settings &amp; Invoice</button>
+        </div>
+        <div id="previewBody" class="preview-body"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="automations" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Real Google Workspace Execution</div>
+        <h2>3 Built-In Automations That Run Privately Inside Your Google Account</h2>
+        <p>No Zapier bills. No third-party login harvesting. Every automation runs via open, inspectable Google Apps Script directly inside your sheet.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon teal">🎬</div>
+          <h3>1. 1-Click Video Production Kit</h3>
+          <p>Creates structured Google Drive folders (<code>01_Raw_Footage</code>, <code>02_Thumbnails</code>, <code>03_Audio_and_Exports</code>) plus a formatted <strong>Google Doc Script</strong> pre-filled with your linked Sponsor Brief—and logs both links into your row.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon teal">📄</div>
+          <h3>2. Branded Sponsor PDF Invoices</h3>
+          <p>Auto-numbers your invoice, itemizes your base fee plus Usage Rights and Exclusivity add-ons, exports a clean portrait PDF into <code>Sponsor Invoices/YYYY-MM/</code> in Drive, and creates a ready-to-review Gmail Draft with the PDF attached.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon teal">✉️</div>
+          <h3>3. Polite Overdue Reminder Drafts</h3>
+          <p>Flags past-due Net-15/30/60 invoices and drafts calm, contract-date-referencing Gmail follow-ups (gentle, firm, or final tone based on days overdue) with a 3-day cooldown. <strong>Locked strictly to Draft-Only mode.</strong></p>
+        </div>
+      </div>
+      <div style="margin-top:28px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:14px;padding:16px;">
+        <img src="assets/workflow_diagram.jpg" alt="CreatorFlow OS Three-Step Google Workspace Workflow" style="width:100%;border-radius:10px;display:block;">
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Try the Sponsor Math Yourself</div>
+        <h2>Interactive YouTube Sponsor Rate &amp; Add-On Calculator</h2>
+        <p>CreatorFlow OS embeds this exact baseline pricing logic directly into your Sponsor Deals tab so you never underprice integrations or give away ad-whitelisting rights for free.</p>
+      </div>
+      <div class="calc-wrap">
+        <div>
+          <div class="field">
+            <label for="calcViews">Avg. Views (Last 5–10 Long-Form Videos)</label>
+            <input id="calcViews" type="number" min="500" step="500" value="18500">
+          </div>
+          <div class="field">
+            <label for="calcCpm">Target CPM ($ per 1,000 Views — typical benchmark: $20–$40+)</label>
+            <input id="calcCpm" type="number" min="5" step="5" value="30">
+          </div>
+          <div class="field">
+            <label for="calcDeliverable">Deliverable Format</label>
+            <select id="calcDeliverable">
+              <option value="1">60-Second Integration (1.0x)</option>
+              <option value="1.25">90-Second Integration (1.25x)</option>
+              <option value="2.5">Dedicated Video (2.5x)</option>
+              <option value="2">Multi-Video Bundle — 2x (2.0x)</option>
+              <option value="0.45">YouTube Short (0.45x)</option>
+              <option value="0.25">Pinned Comment / Link Only (0.25x)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calcUsage">Commercial Usage / Paid Ad Whitelisting Add-On</label>
+            <select id="calcUsage">
+              <option value="0">None (0%)</option>
+              <option value="0.25" selected>30–60 Days Usage Rights (+25%)</option>
+              <option value="0.5">90 Days Usage Rights (+50%)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="calcExcl">Category Exclusivity Add-On</label>
+            <select id="calcExcl">
+              <option value="0">None (0%)</option>
+              <option value="0.2" selected>30-Day Category Exclusivity (+20%)</option>
+              <option value="0.35">60-Day Category Exclusivity (+35%)</option>
+            </select>
+          </div>
+        </div>
+        <div class="calc-result">
+          <div>
+            <div style="font-size:12px;text-transform:uppercase;letter-spacing:0.08em;color:#94A3B8;font-weight:700;">Suggested Total Quote</div>
+            <div id="outTotal" class="calc-total">$805</div>
+            <div class="calc-row"><span>Base Deliverable Rate</span><strong id="outBase">$555</strong></div>
+            <div class="calc-row"><span>Usage Rights Add-On</span><strong id="outUsage">$139</strong></div>
+            <div class="calc-row"><span>Exclusivity Add-On</span><strong id="outExcl">$111</strong></div>
+          </div>
+          <div class="calc-note">
+            Inside CreatorFlow OS, every add-on also flows straight onto your branded PDF invoice and triggers an automatic 30-day Rights Expiry alert on your Dashboard.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Honest Alternative Comparison</div>
+        <h2>How CreatorFlow OS Compares</h2>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th class="hl">CreatorFlow OS v1.0</th>
+              <th>Notion Creator OSes</th>
+              <th>Etsy Pastel Sheets</th>
+              <th>Creator SaaS Tools</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pricing</td>
+              <td class="hl">$19 launch / $29 one-time</td>
+              <td>$44–$149 one-time</td>
+              <td>$3–$10 one-time</td>
+              <td>$10–$59/mo or 5%–15% cut</td>
+            </tr>
+            <tr>
+              <td>1-Click Drive Folder + Google Doc Script</td>
+              <td class="hl">✓ Native Apps Script</td>
+              <td>Manual Drive folders</td>
+              <td>✗ None</td>
+              <td>✗ Separate apps</td>
+            </tr>
+            <tr>
+              <td>Sponsor Rate Card + Usage Rights Expiry Alerts</td>
+              <td class="hl">✓ Built-in</td>
+              <td>Manual notes</td>
+              <td>✗ Rarely included</td>
+              <td>Partial / paid tiers</td>
+            </tr>
+            <tr>
+              <td>PDF Sponsor Invoicing + Safe Gmail Drafts</td>
+              <td class="hl">✓ Draft-Only Locked</td>
+              <td>✗ Requires Zapier</td>
+              <td>✗ Manual Canva/PDF</td>
+              <td>Varies (+ fees)</td>
+            </tr>
+            <tr>
+              <td>Multi-Stream Revenue &amp; Quarterly Tax Math</td>
+              <td class="hl">✓ Native Formulas</td>
+              <td>Weak math / rollups</td>
+              <td>Often fragile/incomplete</td>
+              <td>Usually not included</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Simple One-Time Pricing</div>
+        <h2>Own Your Creator Command Center Forever</h2>
+        <p>No monthly fees. No platform commission on your brand deals. Transparent Founding Creator pricing while we gather early user feedback for v1.1.</p>
+      </div>
+      <div class="pricing-card">
+        <div class="price-badge">FOUNDING CREATOR LAUNCH — FIRST 25 COPIES</div>
+        <h3 style="font-size:22px;">CreatorFlow OS v1.0 (Complete Edition)</h3>
+        <div class="price-line">
+          <span class="price-now">$19</span>
+          <span class="price-was">$29</span>
+          <span style="font-size:13px;color:#64748B;">USD • One-time payment</span>
+        </div>
+        <p class="price-sub">Instant digital download on Gumroad. Increases to $29 standard after the first 25 founding buyers.</p>
+        <ul class="check-list">
+          <li>1-Click Native Google Sheets Builder (<code>SetupWorkbook.gs</code>) — builds all 5 tabs, charts &amp; protected formula columns automatically</li>
+          <li>Full open Apps Script source (<code>Code.gs</code>, <code>Sidebar.html</code>, <code>HelpDialog.html</code>)</li>
+          <li>All 3 Automations: Drive/Docs Video Kit, Branded PDF Invoices, &amp; Draft-Only Overdue Gmail Reminders</li>
+          <li>Pre-formatted Demo &amp; Blank spreadsheet files for instant preview + 1-click Demo Reset</li>
+          <li>Printable Interactive Buyer Handbook, Installation Guide, User Manual &amp; Troubleshooting Guide</li>
+          <li>Lifetime v1.x bug fixes and updates included</li>
+        </ul>
+        <!-- Wired to your Gumroad CreatorFlow OS v1.0 permalink (publish product on Gumroad once payouts are connected) -->
+        <a id="gumroadCheckoutBtn" href="https://vinneyhale.gumroad.com/l/creatorflow-os" target="_blank" rel="noopener" class="btn btn-primary" style="width:100%;font-size:16px;padding:15px;">Get CreatorFlow OS on Gumroad — $19</a>
+        <p style="text-align:center;font-size:12px;color:#64748B;margin-top:12px;">Requires a free Google account (@gmail.com or Google Workspace). Runs 100% privately inside your own Google Drive.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-kicker">Honest Answers</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Will CreatorFlow OS ever send an email to a sponsor automatically?</summary>
+          <p><strong>No — never.</strong> Gmail automation is strictly locked to <strong>Draft-Only Mode</strong>. The code only calls <code>GmailApp.createDraft()</code> and never contains <code>sendEmail()</code>. Every invoice and overdue reminder waits in your Gmail Drafts folder for your review.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Does this work in Microsoft Excel or Apple Numbers?</summary>
+          <p>We include styled <code>.xlsx</code> Demo and Blank workbooks for local inspection and easy Drive upload, but <strong>CreatorFlow OS is built as a 100% Native Google Sheets system</strong>. The 3 Google Workspace automations (Drive folders, Google Doc scripts, PDF invoice export, and Gmail drafts) run strictly inside Google Sheets via Google Apps Script.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why does Google show a "Google hasn't verified this app" screen during setup?</summary>
+          <p>Because CreatorFlow OS has no third-party SaaS server—you copy the open source code directly into your own private Google Sheet. Google displays that standard notice for all personal user-owned Apps Scripts. You can inspect every line of code before clicking Allow.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do I need a paid Google Workspace plan or YouTube API keys?</summary>
+          <p>No. A standard free personal <code>@gmail.com</code> Google account runs every formula and automation at $0/month. You do not need to configure Google Cloud Console or OAuth API keys.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How long does setup take, and how do I clear the sample data?</summary>
+          <p>Setup takes about 3–5 minutes following the included step-by-step Installation Guide. Once you finish exploring the sample channel data, click <strong>⚡ CreatorFlow → Setup &amp; Maintenance → Reset Demo Data</strong> to clear sample rows cleanly without breaking a single formula.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p><strong>CreatorFlow OS v1.0</strong> — Built for Solo Monetized YouTube Creators</p>
+      <p>100% Private Google Workspace System • Tax estimates are informational only and do not constitute legal or CPA advice.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
